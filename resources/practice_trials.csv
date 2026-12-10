@@ -1,0 +1,9 @@
+﻿Trialcount,stimuNO,Group,VTone,OTone,Focus,Inton,Wav,s,StiDuration,Answer,AnsLabel,Subj,Verb,Obj,Sentence,FbText,audio,audioPath
+1,4,zhi,4,2,F,S,004_TNP_zhi_T4T2_FS.wav,TNP,1686,2,二声,小孙,念,直,小孙念直。,正确答案：第二声（按2键）,TNP/004_TNP_zhi_T4T2_FS.wav,resources/audio/TNP/004_TNP_zhi_T4T2_FS.wav
+2,13,hu,2,3,I,Q,013_TNP_hu_T2T3_IQ.wav,TNP,1372,3,三声,小方,读,虎,小方读虎？,正确答案：第三声（按3键）,TNP/013_TNP_hu_T2T3_IQ.wav,resources/audio/TNP/013_TNP_hu_T2T3_IQ.wav
+3,1,zhi,1,1,W,S,001_TNP_zhi_T1T1_WS.wav,TNP,1245,1,一声,小孙,说,知,小孙说知。,正确答案：第一声（按1键）,TNP/001_TNP_zhi_T1T1_WS.wav,resources/audio/TNP/001_TNP_zhi_T1T1_WS.wav
+4,15,hu,1,4,W,Q,015_TNP_hu_T1T4_WQ.wav,TNP,985,4,四声,小方,说,户,小方说户？,正确答案：第四声（按4键）,TNP/015_TNP_hu_T1T4_WQ.wav,resources/audio/TNP/015_TNP_hu_T1T4_WQ.wav
+5,12,hu,3,2,M,Q,012_TNP_hu_T3T2_MQ.wav,TNP,1754,2,二声,小方,写,湖,小方写湖？,正确答案：第二声（按2键）,TNP/012_TNP_hu_T3T2_MQ.wav,resources/audio/TNP/012_TNP_hu_T3T2_MQ.wav
+6,7,zhi,2,4,I,S,007_TNP_zhi_T2T4_IS.wav,TNP,1372,4,四声,小孙,读,治,小孙读治。,正确答案：第四声（按4键）,TNP/007_TNP_zhi_T2T4_IS.wav,resources/audio/TNP/007_TNP_zhi_T2T4_IS.wav
+7,10,hu,4,1,F,Q,010_TNP_hu_T4T1_FQ.wav,TNP,1588,1,一声,小方,念,呼,小方念呼？,正确答案：第一声（按1键）,TNP/010_TNP_hu_T4T1_FQ.wav,resources/audio/TNP/010_TNP_hu_T4T1_FQ.wav
+8,6,zhi,3,3,M,S,006_TNP_zhi_T3T3_MS.wav,TNP,1759,3,三声,小孙,写,纸,小孙写纸。,正确答案：第三声（按3键）,TNP/006_TNP_zhi_T3T3_MS.wav,resources/audio/TNP/006_TNP_zhi_T3T3_MS.wav

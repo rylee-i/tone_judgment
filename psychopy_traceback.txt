@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Psychopy\lib\site-packages\psychopy_app\builder\builder.py", line 1658, in onPavloviaSync
+    pavlovia_ui.syncProject(parent=self, file=self.filename, project=self.project)
+  File "D:\Psychopy\lib\site-packages\psychopy_app\pavlovia_ui\project.py", line 781, in syncProject
+    project = PavloviaProject(projName, localRoot=file)
+  File "D:\Psychopy\lib\site-packages\psychopy\projects\pavlovia.py", line 756, in __init__
+    if self.repo and not self.repo.config_reader().has_option("pull", "rebase"):
+  File "D:\Psychopy\lib\site-packages\psychopy\projects\pavlovia.py", line 1139, in repo
+    raise AttributeError("The requested local path for project\n\t{}\n"
+AttributeError: The requested local path for project
+	'D:\\A每学期\\研究生各学期\\2026秋季学期\\感知程序线上打包\\PsychoPy_声调判断\\tone_judgment.psyexp'
+sits inside another folder, which git will not permit. You might like to set the project local folder to be 
+	'D:\\A每学期\\研究生各学期\\2026秋季学期\\感知程序线上打包\\PsychoPy_声调判断'
